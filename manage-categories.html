@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Multipage Blog Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container nav_container">
+            <a href="index.html" class="nav_logo">EGATOR</a>
+            <ul class="nav_item">
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Srevices</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <!-- <li><a href="signin.html">Sign In</a></li> -->
+                <li class="nav_profile">
+                    <div class="avatar">
+                        <img src="images/avatar1.jpg">
+                    </div>
+                    <ul>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="logout.html">Log Out</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <button id="open_nav-btn"><i class="fa-solid fa-bars"></i></button>
+            <button id="close_nav-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </nav>
+    <section class="dashboard">
+        <div class="container dashboard_container">
+            <button  id="show_sidebar-btn" class="sidebar_toggle"><i class="fa-solid fa-chevron-right"></i></button>
+            <button  id="hide_sidebar-btn" class="sidebar_toggle"><i class="fa-solid fa-angle-left"></i></button>
+            <aside>
+                <ul>
+                    <li>
+                        <a href="add-post.html"><i class="fa-regular fa-pen-to-square"></i>
+                            <h5>Add Post</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dashboard.html"><i class="fa-solid fa-clipboard-list"></i>
+                            <h5>Manage Post</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="add-user.html"><i class="fa-solid fa-user"></i>
+                            <h5>Add User</h5>
+                        </a>
+                    </li>
+                    <li>
+                    <li>
+                        <a href="manage-user.html"><i class="fa-solid fa-user"></i>
+                            <h5>Manage User</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="add-category.html"><i class="fa-regular fa-pen-to-square"></i>
+                            <h5>Add Category</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="manage-categories.html"><i class="fa-solid fa-list"></i>
+                            <h5>Manage Categories</h5>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+            <main>
+                <h2>Manage Categories</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Edit</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td>Travel</td>
+                            <td><a href="edit-category.html" class="btn sm">Edit</a></td>
+                            <td><a href="delete-category.html" class="btn sm danger">Delete</a></td>
+                        </tr>
+                        <tr>
+                            <td>Wild Life</td>
+                            <td><a href="edit-category.html" class="btn sm">Edit</a></td>
+                            <td><a href="delete-category.html" class="btn sm danger">Delete</a></td>
+                        </tr>
+                        <tr>
+                            <td>Music</td>
+                            <td><a href="edit-category.html" class="btn sm">Edit</a></td>
+                            <td><a href="delete-category.html" class="btn sm danger">Delete</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+    </section>
+    <footer>
+        <div class="footer_socials">
+            <a href="https://www.youtube.com" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+            <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i> </a>
+            <a href="https://pk.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i> </a>
+            <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <div class="container footer_container">
+            <article>
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="">Art </a></li>
+                    <li><a href="">Wild Life </a></li>
+                    <li><a href="">Travel</a></li>
+                    <li><a href="">Sciene & Technology</a></li>
+                    <li><a href="">Food </a></li>
+
+                </ul>
+            </article>
+            <article>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="">Online Support </a></li>
+                    <li><a href="">Call Number</a></li>
+                    <li><a href="">Location</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Social Support </a></li>
+
+                </ul>
+            </article>
+            <article>
+                <h4>Blog</h4>
+                <ul>
+                    <li><a href="">Safety </a></li>
+                    <li><a href=""> Repair</a></li>
+                    <li><a href="">Recent</a></li>
+                    <li><a href="">Popular</a></li>
+                    <li><a href="">Categories </a></li>
+
+                </ul>
+            </article>
+            <article>
+                <h4>Premalinks</h4>
+                <ul>
+                    <li><a href="">Home </a></li>
+                    <li><a href="">About </a></li>
+                    <li><a href="">Srevices</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Contact </a></li>
+
+                </ul>
+            </article>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
